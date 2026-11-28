@@ -1,0 +1,54 @@
+name: A number looks wrong
+description: A power or stat differs from Mids or the game
+labels: ["numbers"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please check [Known issues](https://github.com/Towers-Tools/VVS-Advantage-alpha/blob/main/KNOWN-ISSUES.md) first."
+  - type: textarea
+    id: version
+    attributes:
+      label: Version
+      description: Open Help → About VVS Advantage, press Copy details, and paste it here.
+    validations:
+      required: true
+  - type: input
+    id: power
+    attributes:
+      label: Power or stat
+    validations:
+      required: true
+  - type: input
+    id: vvs
+    attributes:
+      label: The VVS value
+    validations:
+      required: true
+  - type: input
+    id: other
+    attributes:
+      label: The other value
+      description: "What is it, and where is it from?"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where is the other value from?
+      options:
+        - Mids
+        - In game (Combat Attributes / Real Numbers)
+        - Wiki or forum
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: build
+    attributes:
+      label: Build file (.vvsbuild.json)
+      description: Drag the file into this box.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag the file into this box.

@@ -1,0 +1,21 @@
+name: Got stuck or confused
+description: Something was hard to find or understand
+labels: ["confusing"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please check [Known issues](https://github.com/Towers-Tools/VVS-Advantage-alpha/blob/main/KNOWN-ISSUES.md) first."
+  - type: textarea
+    id: trying
+    attributes:
+      label: What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: stuck
+    attributes:
+      label: Where did you get stuck?
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
