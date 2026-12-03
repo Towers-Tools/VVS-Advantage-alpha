@@ -48,7 +48,7 @@ VVS Advantage reads Mids build files: `.mbd` and `.mxd`.
 - **One file:** choose **File**, then **Import Mids build...** (Ctrl+I), or drag the file onto the window.
 - **A whole folder:** choose **File**, then **Import Mids folder...**.
 
-The import never changes your original file. The result opens as a new build that isn't saved yet, so use **Save as...** to keep it as a VVS build (`.vvsbuild.json`).
+The import never changes your original file. The result opens as a new build that isn't saved yet, so use **Save as...** to keep it as a VVS build (`.vbf`).
 
 If something in the Mids build can't be matched to the current data, VVS Advantage doesn't hide it. The **Report** tab opens at the bottom. It lists every change, sorted by kind: repaired, renamed, replacement, unmatched and dropped. Each line says where in the build it is. The **Problems** tab lists anything that is wrong in the build (the **Show problems** button jumps there). You can save the report or copy it as Markdown. Please look over an imported build once. Games change names over time, and the report is how you can tell what moved.
 

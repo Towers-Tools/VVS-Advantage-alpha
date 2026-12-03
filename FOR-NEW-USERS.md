@@ -16,7 +16,7 @@ You don't need to know Mids or any other build planner. This guide walks you thr
 8. Slot enhancements. Click a slot square. A picker opens. Choose a type with the filter buttons (Set IO, Common IO, SO / DO / TO and others), click a piece, and it goes into the slot. The picker then moves to the next empty slot, so you can keep clicking. Press Esc to close it.
 9. Slot a set. Pick **Set IO**, choose the set, then click its pieces one after another. The picker shows an "If slotted" preview so you can see what a piece adds before you click.
 10. Watch the **Totals** (top right) and the **Set bonuses** tab as you go. The red error badge in the header row means something is wrong. Open the **Problems** tab to read it.
-11. Save: choose **File**, then **Save** (Ctrl+S). The first time, you choose a name and a place. Build files end in `.vvsbuild.json`. Open it later with **File**, then **Open...** or **Open recent**.
+11. Save: choose **File**, then **Save** (Ctrl+S). The first time, you choose a name and a place. Build files end in `.vbf` (older builds end in `.vvsbuild.json` and still open). Open it later with **File**, then **Open...** or **Open recent**.
 
 Made a mistake? **Edit**, then **Undo** (Ctrl+Z). **Edit**, then **History...** shows all your changes.
 

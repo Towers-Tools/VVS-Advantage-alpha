@@ -45,7 +45,7 @@ body:
   - type: textarea
     id: build
     attributes:
-      label: Build file (.vvsbuild.json)
+      label: Build file (.vbf)
       description: Drag the file into this box.
   - type: textarea
     id: screenshot

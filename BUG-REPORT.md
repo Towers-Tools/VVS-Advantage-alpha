@@ -28,5 +28,5 @@ Where the other value is from (Mids, in game (Combat Attributes / Real Numbers),
 
 Attach the build file, a screenshot, and any crash file.
 
-- The build file ends in `.vvsbuild.json`.
+- The build file ends in `.vbf` (older builds end in `.vvsbuild.json` and still open).
 - A crash file is called `crash-` followed by a date, ending in `.txt`. Find it with Help → Open log folder.

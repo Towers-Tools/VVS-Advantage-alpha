@@ -91,7 +91,7 @@ VVS Advantage keeps your settings and logs in a folder of its own. It is created
 
 In it you will find `settings.json` (your settings) and a `logs` folder (crash reports).
 
-**Your saved builds** go wherever you save them. The first time, the Save dialog opens in your builds folder, which is `VVS Advantage` inside your Documents folder unless you change it in **Settings**, under **Start-up**, **Builds folder**. Build files end in `.vvsbuild.json`. Back them up like any other file.
+**Your saved builds** go wherever you save them. The first time, the Save dialog opens in your builds folder, which is `VVS Advantage` inside your Documents folder unless you change it in **Settings**, under **Start-up**, **Builds folder**. Build files end in `.vbf`. Back them up like any other file.
 
 On macOS, in Finder: **Go**, **Go to Folder...**, then paste the path above.
 
@@ -115,7 +115,7 @@ Before you report something, check [KNOWN-ISSUES](KNOWN-ISSUES.md).
 **If you don't:** choose **Help**, then **About VVS Advantage**, then click **Copy details**. Paste that text into a message to Tower. Add:
 
 - what you did, step by step, what you expected and what happened;
-- the build file (the `.vvsbuild.json` file) if the problem involves a build;
+- the build file (the `.vbf` file) if the problem involves a build;
 - a screenshot.
 
 If the app crashed, it writes a crash file. Choose **Help**, then **Open log folder** to find it (files named `crash-` followed by the date and time). Send the newest one too. If the app crashed last time, it tells you about it the next time you start.

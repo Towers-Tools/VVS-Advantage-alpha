@@ -30,7 +30,7 @@ These are planned but missing from this alpha:
 ## Platforms
 
 - **Windows** is the main platform. Expect a SmartScreen warning the first time you run each drop (More info, then Run anyway). The app isn't code-signed yet.
-- **macOS** builds have not been run on a Mac before the alpha. The first launch may fail in ways we haven't seen. The app isn't signed or notarised, so macOS shows a warning and you do the Terminal steps in [QUICKSTART](QUICKSTART.md). Icons are plain squares on a Mac, because the game art comes from a Mids install and Mids doesn't run there.
+- **macOS** builds have not been run on a Mac before the alpha. The first launch may fail in ways we haven't seen. The app isn't signed or notarised, so macOS shows a warning and you do the Terminal steps in [QUICKSTART](QUICKSTART.md).
 - **Linux** (and Windows with WSL) is untested and optional.
 - There is no installer and no auto-update. Each drop is a new download.
 
